@@ -1,0 +1,272 @@
+[
+  {
+    "id": "metric-vla",
+    "title": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
+    "authors": [
+      "Weihang Li",
+      "Junwen Huang†",
+      "Muayad Chalabi",
+      "Yuan Feng",
+      "Yuming Li",
+      "Junsheng Ding",
+      "Yuan Tian",
+      "Can Lin",
+      "Slobodan Ilic",
+      "Benjamin Busam"
+    ],
+    "venue": "arXiv 2026",
+    "url": "https://colin-de.github.io/Metric-VLA/",
+    "image": "web_pic/metric-vla.png",
+    "image_alt": "Metric-VLA connects language goals, 3D object pose feedback, and robot actions.",
+    "note": "† Corresponding author",
+    "links": [
+      {
+        "label": "Project",
+        "url": "https://colin-de.github.io/Metric-VLA/"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2611.37830"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/colin-de/Metric-VLA"
+      }
+    ],
+    "image_width": 1941,
+    "image_height": 879
+  },
+  {
+    "id": "bop-refer",
+    "title": "BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding",
+    "authors": [
+      "Tomas Hodan",
+      "Vineet Bhat",
+      "Martin Sundermeyer",
+      "Jonathan Tremblay",
+      "Yash Patel",
+      "Médéric Fourmy",
+      "Stephen Tyree",
+      "Junwen Huang",
+      "Varun Burde",
+      "Martin Cífka",
+      "Eric Brachmann",
+      "Vincent Lepetit",
+      "Stan Birchfield",
+      "Jiri Matas",
+      "Carsten Rother"
+    ],
+    "venue": "arXiv 2026",
+    "url": "https://bop.felk.cvut.cz/refer/",
+    "image": "web_pic/bop-refer.jpg",
+    "image_alt": "BOP-Refer benchmark for grounding objects from natural-language queries.",
+    "links": [
+      {
+        "label": "Benchmark",
+        "url": "https://bop.felk.cvut.cz/refer/"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2611.34862"
+      },
+      {
+        "label": "Toolkit",
+        "url": "https://github.com/thodan/bop_refer_toolkit"
+      }
+    ],
+    "image_width": 244,
+    "image_height": 256
+  },
+  {
+    "id": "xyz-ibd",
+    "title": "XYZ-IBD: A High-precision Bin-picking Dataset for Object 6D Pose Estimation Capturing Real-world Industrial Complexity",
+    "authors": [
+      "Junwen Huang",
+      "Jiaqi Hu",
+      "Peter KT Yu",
+      "Martin Sundermeyer",
+      "Slobodan Ilic",
+      "Benjamin Busam"
+    ],
+    "venue": "ECCV 2026",
+    "url": "https://xyz-ibd.github.io/XYZ-IBD/",
+    "image": "web_pic/xyz.png",
+    "image_alt": "xyz-ibd teaser",
+    "links": [],
+    "image_width": 717,
+    "image_height": 502
+  },
+  {
+    "id": "pany",
+    "title": "Pose Anything Anywhere: Model-free Object Poses from Arbitrary References",
+    "authors": [
+      "Hongli Xu*",
+      "Jiaqi Hu*",
+      "Junwen Huang*†",
+      "Boyang Zhong",
+      "Peter KT Yu",
+      "Nassir Navab",
+      "Benjamin Busam",
+      "Slobodan Ilic"
+    ],
+    "venue": "ECCV 2026",
+    "url": "https://arxiv.org/abs/2606.23634",
+    "image": "web_pic/pany.jpg",
+    "image_alt": "pany teaser",
+    "links": [],
+    "note": "* Joint first authors; † Corresponding author",
+    "image_width": 1892,
+    "image_height": 1282
+  },
+  {
+    "id": "raypose",
+    "title": "RayPose: Ray Bundling Diffusion for Template Views in Unseen 6D Object Pose Estimation",
+    "authors": [
+      "Junwen Huang",
+      "Shishir Reddy Vutukur",
+      "Peter KT Yu",
+      "Nassir Navab",
+      "Slobodan Ilic",
+      "Benjamin Busam"
+    ],
+    "venue": "ICCV 2025",
+    "url": "https://demianhj.github.io/projects/RayPose/",
+    "image": "projects/RayPose/static/images/teaser.jpg",
+    "image_alt": "raypose teaser",
+    "links": [],
+    "image_width": 2068,
+    "image_height": 1229
+  },
+  {
+    "id": "gce-pose",
+    "title": "GCE-Pose: Global Context Enhancement for Category-level Object Pose Estimation",
+    "authors": [
+      "Weihang Li*",
+      "Hongli Xu*",
+      "Junwen Huang*†",
+      "Hyunjun Jung*",
+      "Peter KT Yu",
+      "Nassir Navab",
+      "Benjamin Busam"
+    ],
+    "venue": "CVPR 2025",
+    "url": "https://arxiv.org/abs/2502.04293",
+    "image": "web_pic/gcepose.png",
+    "image_alt": "GCE-Pose teaser",
+    "links": [],
+    "note": "* Joint first authors; † Corresponding author",
+    "image_width": 1317,
+    "image_height": 1026
+  },
+  {
+    "id": "matchu",
+    "title": "MatchU: Matching Unseen Objects for 6D Pose Estimation from RGB-D Images",
+    "authors": [
+      "Junwen Huang",
+      "Hao Yu",
+      "Kuan-Ting Yu",
+      "Nassir Navab",
+      "Slobodan Ilic",
+      "Benjamin Busam"
+    ],
+    "venue": "CVPR 2024",
+    "url": "https://arxiv.org/abs/2403.01517",
+    "image": "web_pic/matchu.png",
+    "image_alt": "MatchU teaser",
+    "links": [],
+    "image_width": 1608,
+    "image_height": 1280
+  },
+  {
+    "id": "ttapose",
+    "title": "TTAPose: Test-Time Adaptation for Unseen Object Pose Estimation",
+    "authors": [
+      "Junwen Huang",
+      "Peter KT Yu",
+      "Nassir Navab",
+      "Benjamin Busam"
+    ],
+    "venue": "IEEE RA-L 2025",
+    "url": "https://ieeexplore.ieee.org/document/10976352",
+    "image": "web_pic/ttapose_teaser.png",
+    "image_alt": "ttapose teaser",
+    "links": [],
+    "image_width": 3364,
+    "image_height": 1936
+  },
+  {
+    "id": "ssr-2d",
+    "title": "SSR-2D: Semantic 3D Scene Reconstruction from 2D Images",
+    "authors": [
+      "Junwen Huang",
+      "Alexey Artemov",
+      "Yujin Chen",
+      "Shuaifeng Zhi",
+      "Kai Xu",
+      "Matthias Nießner"
+    ],
+    "venue": "IEEE TPAMI 2024",
+    "url": "https://arxiv.org/abs/2302.03640",
+    "image": "web_pic/ssr2d.png",
+    "image_alt": "SSR-2D teaser",
+    "links": [],
+    "image_width": 1029,
+    "image_height": 1574
+  },
+  {
+    "id": "alignist",
+    "title": "Alignist: CAD-Informed Orientation Distribution Estimation by Fusing Shape and Correspondences",
+    "authors": [
+      "Shishir Reddy Vutukur",
+      "Rasmus Laurvig Haugaard",
+      "Junwen Huang",
+      "Benjamin Busam",
+      "Tolga Birdal"
+    ],
+    "venue": "ECCV 2024",
+    "url": "https://arxiv.org/abs/2409.06683",
+    "image": "web_pic/alignist.png",
+    "image_alt": "Alignist teaser",
+    "links": [],
+    "image_width": 1202,
+    "image_height": 1554
+  },
+  {
+    "id": "stablepose",
+    "title": "StablePose: Learning 6D Object Poses from Geometrically Stable Patches",
+    "authors": [
+      "Yifei Shi*",
+      "Junwen Huang*",
+      "Xin Xu",
+      "Yifan Zhang",
+      "Kai Xu"
+    ],
+    "venue": "CVPR 2021",
+    "url": "https://arxiv.org/abs/2102.09334",
+    "image": "web_pic/stablepose.png",
+    "image_alt": "StablePose teaser",
+    "links": [],
+    "note": "* Joint first authors",
+    "image_width": 875,
+    "image_height": 750
+  },
+  {
+    "id": "symmetrynet",
+    "title": "SymmetryNet: Learning to Predict Reflectional and Rotational Symmetries of 3D Shapes from Single-View RGB-D Images",
+    "authors": [
+      "Yifei Shi",
+      "Junwen Huang",
+      "Hongjia Zhang",
+      "Xin Xu",
+      "Szymon Rusinkiewicz",
+      "Kai Xu"
+    ],
+    "venue": "ACM TOG 2020",
+    "url": "https://arxiv.org/abs/2008.00485",
+    "image": "web_pic/symmetrynet.png",
+    "image_alt": "SymmetryNet teaser",
+    "links": [],
+    "image_width": 1018,
+    "image_height": 772
+  }
+]
