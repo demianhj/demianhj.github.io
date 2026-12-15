@@ -14,7 +14,7 @@
     <link rel="sitemap" type="application/xml" href="/sitemap.xml">
     <link rel="icon" type="image/jpeg" href="web_pic/horse.jpg">
     <link rel="apple-touch-icon" href="web_pic/horse.jpg">
-    <link rel="stylesheet" href="assets/css/home.css">
+    <link rel="stylesheet" href="assets/css/home.css?v=academic-20261216">
 
     <meta property="og:title" content="Junwen Huang - Homepage">
     <meta property="og:site_name" content="Junwen Huang">
@@ -66,29 +66,43 @@
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
         <div class="nav-inner">
+            <a class="site-brand" href="#about">Junwen Huang</a>
             <nav class="nav-links" aria-label="Primary">
                 <a href="#about">About</a>
-                <a href="#activities">Activities</a>
                 <a href="#publications">Publications</a>
-                <a href="#projects">Student Projects</a>
+                <a href="#activities">Service</a>
             </nav>
         </div>
     </header>
 
     <div class="container">
-        <aside class="sidebar">
+        <aside class="sidebar" aria-label="Profile and affiliations">
             <div class="profile-header">
                 <img class="profile-photo" src="web_pic/me.png" alt="Junwen Huang" width="180" height="180" fetchpriority="high">
-                <h1 class="name">Junwen Huang</h1>
-                <div class="affiliation">
-                    <p class="research-tagline">Computer Vision for AI &amp; Robotics</p>
-                    <p>PhD @ Technical University of Munich</p>
-                    <p>Visiting Researcher @ University of Cambridge</p>
+                <div class="profile-summary">
+                    <h1 class="name">Junwen Huang</h1>
+                    <p class="research-tagline">Computer Vision<br> for AI &amp; Robotics</p>
                 </div>
             </div>
+
+            <div class="affiliation" aria-label="Academic affiliations">
+                <div class="institution">
+                    <a class="institution-mark" href="https://www.tum.de/en/" aria-label="Technical University of Munich">
+                        <img class="institution-logo institution-logo--tum" src="assets/images/tum.svg" alt="Technical University of Munich" width="80" height="42">
+                    </a>
+                    <p class="institution-role">Ph.D., Technical University of Munich</p>
+                </div>
+                <div class="institution">
+                    <a class="institution-mark" href="https://www.cam.ac.uk/" aria-label="University of Cambridge">
+                        <img class="institution-logo institution-logo--cambridge" src="assets/images/cambridge.svg" alt="University of Cambridge" width="186" height="40">
+                    </a>
+                    <p class="institution-role">Visiting researcher</p>
+                </div>
+            </div>
+
             <div class="contact-section">
-                <ul class="contact-list">
-                    <li><a href="mailto:junwen.huang@tum.de">junwen.huang@tum.de</a></li>
+                <a class="email-link" href="mailto:junwen.huang@tum.de">junwen.huang@tum.de</a>
+                <ul class="contact-list" aria-label="Academic and professional profiles">
                     <li><a href="https://scholar.google.com/citations?hl=de&amp;user=EqmkdrAAAAAJ">Google Scholar</a></li>
                     <li><a href="https://www.linkedin.com/in/junwen-huang-7b8b9021a/?originalSubdomain=de">LinkedIn</a></li>
                 </ul>
@@ -127,6 +141,218 @@
                 </ul>
             </section>
 
+            <section class="section" id="publications" aria-labelledby="publications-heading">
+                <div class="section-heading">
+                    <h2 id="publications-heading">Selected Publications</h2>
+                    <a class="section-link" href="https://scholar.google.com/citations?hl=de&amp;user=EqmkdrAAAAAJ">All publications <span aria-hidden="true">↗</span></a>
+                </div>
+<article class="publication-item" id="pub-metric-vla">
+  <a class="publication-teaser" href="https://colin-de.github.io/Metric-VLA/" target="_blank" rel="noopener noreferrer"
+     aria-label="View Metric-VLA: Closing the Loop Between 3D Object Pose and Action">
+    <img src="web_pic/metric-vla.png" alt="Metric-VLA tracks the current and goal object poses during real-world robot manipulation."
+         width="638" height="546"
+         class="publication-image" loading="lazy" decoding="async">
+  </a>
+  <div class="publication-info">
+    <h3 class="publication-title"><a href="https://colin-de.github.io/Metric-VLA/" target="_blank" rel="noopener noreferrer">Metric-VLA: Closing the Loop Between 3D Object Pose and Action</a></h3>
+    <p class="publication-authors">Weihang Li, <strong>Junwen Huang†</strong>, Muayad Chalabi, Yuan Feng, Yuming Li, Junsheng Ding, Yuan Tian, Can Lin, Slobodan Ilic, Benjamin Busam</p>
+    <p class="publication-note">† Corresponding author</p>
+    <div class="publication-meta">
+      <span class="publication-venue">arXiv 2026</span>
+      <ul class="publication-links" aria-label="Resources for Metric-VLA: Closing the Loop Between 3D Object Pose and Action">
+      <li><a href="https://colin-de.github.io/Metric-VLA/" target="_blank" rel="noopener noreferrer">Project</a></li>
+      <li><a href="https://arxiv.org/abs/2611.37830" target="_blank" rel="noopener noreferrer">Paper</a></li>
+      <li><a href="https://github.com/colin-de/Metric-VLA" target="_blank" rel="noopener noreferrer">Code</a></li>
+      </ul>
+    </div>
+  </div>
+</article>
+
+<article class="publication-item" id="pub-bop-refer">
+  <a class="publication-teaser" href="https://bop.felk.cvut.cz/refer/" target="_blank" rel="noopener noreferrer"
+     aria-label="View BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding">
+    <img src="web_pic/bop-refer.jpg" alt="BOP-Refer benchmark for grounding objects from natural-language queries."
+         width="244" height="256"
+         class="publication-image" loading="lazy" decoding="async">
+  </a>
+  <div class="publication-info">
+    <h3 class="publication-title"><a href="https://bop.felk.cvut.cz/refer/" target="_blank" rel="noopener noreferrer">BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding</a></h3>
+    <p class="publication-authors">Tomas Hodan, Vineet Bhat, Martin Sundermeyer, Jonathan Tremblay, Yash Patel, Médéric Fourmy, Stephen Tyree, <strong>Junwen Huang</strong>, Varun Burde, Martin Cífka, Eric Brachmann, Vincent Lepetit, Stan Birchfield, Jiri Matas, Carsten Rother</p>
+    <div class="publication-meta">
+      <span class="publication-venue">arXiv 2026</span>
+      <ul class="publication-links" aria-label="Resources for BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding">
+      <li><a href="https://bop.felk.cvut.cz/refer/" target="_blank" rel="noopener noreferrer">Benchmark</a></li>
+      <li><a href="https://arxiv.org/abs/2611.34862" target="_blank" rel="noopener noreferrer">Paper</a></li>
+      <li><a href="https://github.com/thodan/bop_refer_toolkit" target="_blank" rel="noopener noreferrer">Toolkit</a></li>
+      </ul>
+    </div>
+  </div>
+</article>
+
+<article class="publication-item" id="pub-xyz-ibd">
+  <a class="publication-teaser" href="https://xyz-ibd.github.io/XYZ-IBD/" target="_blank" rel="noopener noreferrer"
+     aria-label="View XYZ-IBD: A High-precision Bin-picking Dataset for Object 6D Pose Estimation Capturing Real-world Industrial Complexity">
+    <img src="web_pic/xyz.png" alt="xyz-ibd teaser"
+         width="717" height="502"
+         class="publication-image" loading="lazy" decoding="async">
+  </a>
+  <div class="publication-info">
+    <h3 class="publication-title"><a href="https://xyz-ibd.github.io/XYZ-IBD/" target="_blank" rel="noopener noreferrer">XYZ-IBD: A High-precision Bin-picking Dataset for Object 6D Pose Estimation Capturing Real-world Industrial Complexity</a></h3>
+    <p class="publication-authors"><strong>Junwen Huang</strong>, Jiaqi Hu, Peter KT Yu, Martin Sundermeyer, Slobodan Ilic, Benjamin Busam</p>
+    <div class="publication-meta">
+      <span class="publication-venue">ECCV 2026</span>
+    </div>
+  </div>
+</article>
+
+<article class="publication-item" id="pub-pany">
+  <a class="publication-teaser" href="https://arxiv.org/abs/2606.23634" target="_blank" rel="noopener noreferrer"
+     aria-label="View Pose Anything Anywhere: Model-free Object Poses from Arbitrary References">
+    <img src="web_pic/pany.jpg" alt="pany teaser"
+         width="1892" height="1282"
+         class="publication-image" loading="lazy" decoding="async">
+  </a>
+  <div class="publication-info">
+    <h3 class="publication-title"><a href="https://arxiv.org/abs/2606.23634" target="_blank" rel="noopener noreferrer">Pose Anything Anywhere: Model-free Object Poses from Arbitrary References</a></h3>
+    <p class="publication-authors">Hongli Xu*, Jiaqi Hu*, <strong>Junwen Huang*†</strong>, Boyang Zhong, Peter KT Yu, Nassir Navab, Benjamin Busam, Slobodan Ilic</p>
+    <p class="publication-note">* Joint first authors; † Corresponding author</p>
+    <div class="publication-meta">
+      <span class="publication-venue">ECCV 2026</span>
+    </div>
+  </div>
+</article>
+
+<article class="publication-item" id="pub-raypose">
+  <a class="publication-teaser" href="https://demianhj.github.io/projects/RayPose/" target="_blank" rel="noopener noreferrer"
+     aria-label="View RayPose: Ray Bundling Diffusion for Template Views in Unseen 6D Object Pose Estimation">
+    <img src="projects/RayPose/static/images/teaser.jpg" alt="raypose teaser"
+         width="2068" height="1229"
+         class="publication-image" loading="lazy" decoding="async">
+  </a>
+  <div class="publication-info">
+    <h3 class="publication-title"><a href="https://demianhj.github.io/projects/RayPose/" target="_blank" rel="noopener noreferrer">RayPose: Ray Bundling Diffusion for Template Views in Unseen 6D Object Pose Estimation</a></h3>
+    <p class="publication-authors"><strong>Junwen Huang</strong>, Shishir Reddy Vutukur, Peter KT Yu, Nassir Navab, Slobodan Ilic, Benjamin Busam</p>
+    <div class="publication-meta">
+      <span class="publication-venue">ICCV 2025</span>
+    </div>
+  </div>
+</article>
+
+<article class="publication-item" id="pub-gce-pose">
+  <a class="publication-teaser" href="https://arxiv.org/abs/2502.04293" target="_blank" rel="noopener noreferrer"
+     aria-label="View GCE-Pose: Global Context Enhancement for Category-level Object Pose Estimation">
+    <img src="web_pic/gcepose.png" alt="GCE-Pose teaser"
+         width="1317" height="1026"
+         class="publication-image" loading="lazy" decoding="async">
+  </a>
+  <div class="publication-info">
+    <h3 class="publication-title"><a href="https://arxiv.org/abs/2502.04293" target="_blank" rel="noopener noreferrer">GCE-Pose: Global Context Enhancement for Category-level Object Pose Estimation</a></h3>
+    <p class="publication-authors">Weihang Li*, Hongli Xu*, <strong>Junwen Huang*†</strong>, Hyunjun Jung*, Peter KT Yu, Nassir Navab, Benjamin Busam</p>
+    <p class="publication-note">* Joint first authors; † Corresponding author</p>
+    <div class="publication-meta">
+      <span class="publication-venue">CVPR 2025</span>
+    </div>
+  </div>
+</article>
+
+<article class="publication-item" id="pub-matchu">
+  <a class="publication-teaser" href="https://arxiv.org/abs/2403.01517" target="_blank" rel="noopener noreferrer"
+     aria-label="View MatchU: Matching Unseen Objects for 6D Pose Estimation from RGB-D Images">
+    <img src="web_pic/matchu.png" alt="MatchU teaser"
+         width="1608" height="1280"
+         class="publication-image" loading="lazy" decoding="async">
+  </a>
+  <div class="publication-info">
+    <h3 class="publication-title"><a href="https://arxiv.org/abs/2403.01517" target="_blank" rel="noopener noreferrer">MatchU: Matching Unseen Objects for 6D Pose Estimation from RGB-D Images</a></h3>
+    <p class="publication-authors"><strong>Junwen Huang</strong>, Hao Yu, Kuan-Ting Yu, Nassir Navab, Slobodan Ilic, Benjamin Busam</p>
+    <div class="publication-meta">
+      <span class="publication-venue">CVPR 2024</span>
+    </div>
+  </div>
+</article>
+
+<article class="publication-item" id="pub-ttapose">
+  <a class="publication-teaser" href="https://ieeexplore.ieee.org/document/10976352" target="_blank" rel="noopener noreferrer"
+     aria-label="View TTAPose: Test-Time Adaptation for Unseen Object Pose Estimation">
+    <img src="web_pic/ttapose_teaser.png" alt="ttapose teaser"
+         width="3364" height="1936"
+         class="publication-image" loading="lazy" decoding="async">
+  </a>
+  <div class="publication-info">
+    <h3 class="publication-title"><a href="https://ieeexplore.ieee.org/document/10976352" target="_blank" rel="noopener noreferrer">TTAPose: Test-Time Adaptation for Unseen Object Pose Estimation</a></h3>
+    <p class="publication-authors"><strong>Junwen Huang</strong>, Peter KT Yu, Nassir Navab, Benjamin Busam</p>
+    <div class="publication-meta">
+      <span class="publication-venue">IEEE RA-L 2025</span>
+    </div>
+  </div>
+</article>
+
+<article class="publication-item" id="pub-ssr-2d">
+  <a class="publication-teaser" href="https://arxiv.org/abs/2302.03640" target="_blank" rel="noopener noreferrer"
+     aria-label="View SSR-2D: Semantic 3D Scene Reconstruction from 2D Images">
+    <img src="web_pic/ssr2d.png" alt="SSR-2D teaser"
+         width="1029" height="1574"
+         class="publication-image" loading="lazy" decoding="async">
+  </a>
+  <div class="publication-info">
+    <h3 class="publication-title"><a href="https://arxiv.org/abs/2302.03640" target="_blank" rel="noopener noreferrer">SSR-2D: Semantic 3D Scene Reconstruction from 2D Images</a></h3>
+    <p class="publication-authors"><strong>Junwen Huang</strong>, Alexey Artemov, Yujin Chen, Shuaifeng Zhi, Kai Xu, Matthias Nießner</p>
+    <div class="publication-meta">
+      <span class="publication-venue">IEEE TPAMI 2024</span>
+    </div>
+  </div>
+</article>
+
+<article class="publication-item" id="pub-alignist">
+  <a class="publication-teaser" href="https://arxiv.org/abs/2409.06683" target="_blank" rel="noopener noreferrer"
+     aria-label="View Alignist: CAD-Informed Orientation Distribution Estimation by Fusing Shape and Correspondences">
+    <img src="web_pic/alignist.png" alt="Alignist teaser"
+         width="1202" height="1554"
+         class="publication-image" loading="lazy" decoding="async">
+  </a>
+  <div class="publication-info">
+    <h3 class="publication-title"><a href="https://arxiv.org/abs/2409.06683" target="_blank" rel="noopener noreferrer">Alignist: CAD-Informed Orientation Distribution Estimation by Fusing Shape and Correspondences</a></h3>
+    <p class="publication-authors">Shishir Reddy Vutukur, Rasmus Laurvig Haugaard, <strong>Junwen Huang</strong>, Benjamin Busam, Tolga Birdal</p>
+    <div class="publication-meta">
+      <span class="publication-venue">ECCV 2024</span>
+    </div>
+  </div>
+</article>
+
+<article class="publication-item" id="pub-stablepose">
+  <a class="publication-teaser" href="https://arxiv.org/abs/2102.09334" target="_blank" rel="noopener noreferrer"
+     aria-label="View StablePose: Learning 6D Object Poses from Geometrically Stable Patches">
+    <img src="web_pic/stablepose.png" alt="StablePose teaser"
+         width="875" height="750"
+         class="publication-image" loading="lazy" decoding="async">
+  </a>
+  <div class="publication-info">
+    <h3 class="publication-title"><a href="https://arxiv.org/abs/2102.09334" target="_blank" rel="noopener noreferrer">StablePose: Learning 6D Object Poses from Geometrically Stable Patches</a></h3>
+    <p class="publication-authors">Yifei Shi*, <strong>Junwen Huang*</strong>, Xin Xu, Yifan Zhang, Kai Xu</p>
+    <p class="publication-note">* Joint first authors</p>
+    <div class="publication-meta">
+      <span class="publication-venue">CVPR 2021</span>
+    </div>
+  </div>
+</article>
+
+<article class="publication-item" id="pub-symmetrynet">
+  <a class="publication-teaser" href="https://arxiv.org/abs/2008.00485" target="_blank" rel="noopener noreferrer"
+     aria-label="View SymmetryNet: Learning to Predict Reflectional and Rotational Symmetries of 3D Shapes from Single-View RGB-D Images">
+    <img src="web_pic/symmetrynet.png" alt="SymmetryNet teaser"
+         width="1018" height="772"
+         class="publication-image" loading="lazy" decoding="async">
+  </a>
+  <div class="publication-info">
+    <h3 class="publication-title"><a href="https://arxiv.org/abs/2008.00485" target="_blank" rel="noopener noreferrer">SymmetryNet: Learning to Predict Reflectional and Rotational Symmetries of 3D Shapes from Single-View RGB-D Images</a></h3>
+    <p class="publication-authors">Yifei Shi, <strong>Junwen Huang</strong>, Hongjia Zhang, Xin Xu, Szymon Rusinkiewicz, Kai Xu</p>
+    <div class="publication-meta">
+      <span class="publication-venue">ACM TOG 2020</span>
+    </div>
+  </div>
+</article>
+            </section>
+
             <section class="section" id="activities" aria-labelledby="activities-heading">
                 <h2 id="activities-heading">Professional Activities</h2>
                 <h3>Co-organized Workshops and Challenges</h3>
@@ -156,202 +382,7 @@
                 </ul>
             </section>
 
-            <section class="section" id="publications" aria-labelledby="publications-heading">
-                <h2 id="publications-heading">Selected Publications</h2>
-<article class="publication-item" id="pub-metric-vla">
-  <a class="publication-teaser" href="https://colin-de.github.io/Metric-VLA/" target="_blank" rel="noopener noreferrer"
-     aria-label="View Metric-VLA: Closing the Loop Between 3D Object Pose and Action">
-    <img src="web_pic/metric-vla.png" alt="Metric-VLA connects language goals, 3D object pose feedback, and robot actions."
-         width="1941" height="879"
-         class="publication-image" loading="lazy" decoding="async">
-  </a>
-  <div class="publication-info">
-    <h3 class="publication-title"><a href="https://colin-de.github.io/Metric-VLA/" target="_blank" rel="noopener noreferrer">Metric-VLA: Closing the Loop Between 3D Object Pose and Action</a></h3>
-    <p class="publication-authors">Weihang Li, <strong>Junwen Huang†</strong>, Muayad Chalabi, Yuan Feng, Yuming Li, Junsheng Ding, Yuan Tian, Can Lin, Slobodan Ilic, Benjamin Busam</p>
-    <p class="publication-note">† Corresponding author</p>
-    <p class="publication-meta"><span class="publication-venue">arXiv 2026</span></p>
-    <ul class="publication-links" aria-label="Resources for Metric-VLA: Closing the Loop Between 3D Object Pose and Action">
-      <li><a href="https://colin-de.github.io/Metric-VLA/" target="_blank" rel="noopener noreferrer">Project</a></li>
-      <li><a href="https://arxiv.org/abs/2611.37830" target="_blank" rel="noopener noreferrer">Paper</a></li>
-      <li><a href="https://github.com/colin-de/Metric-VLA" target="_blank" rel="noopener noreferrer">Code</a></li>
-    </ul>
-  </div>
-</article>
 
-<article class="publication-item" id="pub-bop-refer">
-  <a class="publication-teaser" href="https://bop.felk.cvut.cz/refer/" target="_blank" rel="noopener noreferrer"
-     aria-label="View BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding">
-    <img src="web_pic/bop-refer.jpg" alt="BOP-Refer benchmark for grounding objects from natural-language queries."
-         width="244" height="256"
-         class="publication-image" loading="lazy" decoding="async">
-  </a>
-  <div class="publication-info">
-    <h3 class="publication-title"><a href="https://bop.felk.cvut.cz/refer/" target="_blank" rel="noopener noreferrer">BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding</a></h3>
-    <p class="publication-authors">Tomas Hodan, Vineet Bhat, Martin Sundermeyer, Jonathan Tremblay, Yash Patel, Médéric Fourmy, Stephen Tyree, <strong>Junwen Huang</strong>, Varun Burde, Martin Cífka, Eric Brachmann, Vincent Lepetit, Stan Birchfield, Jiri Matas, Carsten Rother</p>
-    <p class="publication-meta"><span class="publication-venue">arXiv 2026</span></p>
-    <ul class="publication-links" aria-label="Resources for BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding">
-      <li><a href="https://bop.felk.cvut.cz/refer/" target="_blank" rel="noopener noreferrer">Benchmark</a></li>
-      <li><a href="https://arxiv.org/abs/2611.34862" target="_blank" rel="noopener noreferrer">Paper</a></li>
-      <li><a href="https://github.com/thodan/bop_refer_toolkit" target="_blank" rel="noopener noreferrer">Toolkit</a></li>
-    </ul>
-  </div>
-</article>
-
-<article class="publication-item" id="pub-xyz-ibd">
-  <a class="publication-teaser" href="https://xyz-ibd.github.io/XYZ-IBD/" target="_blank" rel="noopener noreferrer"
-     aria-label="View XYZ-IBD: A High-precision Bin-picking Dataset for Object 6D Pose Estimation Capturing Real-world Industrial Complexity">
-    <img src="web_pic/xyz.png" alt="xyz-ibd teaser"
-         width="717" height="502"
-         class="publication-image" loading="lazy" decoding="async">
-  </a>
-  <div class="publication-info">
-    <h3 class="publication-title"><a href="https://xyz-ibd.github.io/XYZ-IBD/" target="_blank" rel="noopener noreferrer">XYZ-IBD: A High-precision Bin-picking Dataset for Object 6D Pose Estimation Capturing Real-world Industrial Complexity</a></h3>
-    <p class="publication-authors"><strong>Junwen Huang</strong>, Jiaqi Hu, Peter KT Yu, Martin Sundermeyer, Slobodan Ilic, Benjamin Busam</p>
-    <p class="publication-meta"><span class="publication-venue">ECCV 2026</span></p>
-  </div>
-</article>
-
-<article class="publication-item" id="pub-pany">
-  <a class="publication-teaser" href="https://arxiv.org/abs/2606.23634" target="_blank" rel="noopener noreferrer"
-     aria-label="View Pose Anything Anywhere: Model-free Object Poses from Arbitrary References">
-    <img src="web_pic/pany.jpg" alt="pany teaser"
-         width="1892" height="1282"
-         class="publication-image" loading="lazy" decoding="async">
-  </a>
-  <div class="publication-info">
-    <h3 class="publication-title"><a href="https://arxiv.org/abs/2606.23634" target="_blank" rel="noopener noreferrer">Pose Anything Anywhere: Model-free Object Poses from Arbitrary References</a></h3>
-    <p class="publication-authors">Hongli Xu*, Jiaqi Hu*, <strong>Junwen Huang*†</strong>, Boyang Zhong, Peter KT Yu, Nassir Navab, Benjamin Busam, Slobodan Ilic</p>
-    <p class="publication-note">* Joint first authors; † Corresponding author</p>
-    <p class="publication-meta"><span class="publication-venue">ECCV 2026</span></p>
-  </div>
-</article>
-
-<article class="publication-item" id="pub-raypose">
-  <a class="publication-teaser" href="https://demianhj.github.io/projects/RayPose/" target="_blank" rel="noopener noreferrer"
-     aria-label="View RayPose: Ray Bundling Diffusion for Template Views in Unseen 6D Object Pose Estimation">
-    <img src="projects/RayPose/static/images/teaser.jpg" alt="raypose teaser"
-         width="2068" height="1229"
-         class="publication-image" loading="lazy" decoding="async">
-  </a>
-  <div class="publication-info">
-    <h3 class="publication-title"><a href="https://demianhj.github.io/projects/RayPose/" target="_blank" rel="noopener noreferrer">RayPose: Ray Bundling Diffusion for Template Views in Unseen 6D Object Pose Estimation</a></h3>
-    <p class="publication-authors"><strong>Junwen Huang</strong>, Shishir Reddy Vutukur, Peter KT Yu, Nassir Navab, Slobodan Ilic, Benjamin Busam</p>
-    <p class="publication-meta"><span class="publication-venue">ICCV 2025</span></p>
-  </div>
-</article>
-
-<article class="publication-item" id="pub-gce-pose">
-  <a class="publication-teaser" href="https://arxiv.org/abs/2502.04293" target="_blank" rel="noopener noreferrer"
-     aria-label="View GCE-Pose: Global Context Enhancement for Category-level Object Pose Estimation">
-    <img src="web_pic/gcepose.png" alt="GCE-Pose teaser"
-         width="1317" height="1026"
-         class="publication-image" loading="lazy" decoding="async">
-  </a>
-  <div class="publication-info">
-    <h3 class="publication-title"><a href="https://arxiv.org/abs/2502.04293" target="_blank" rel="noopener noreferrer">GCE-Pose: Global Context Enhancement for Category-level Object Pose Estimation</a></h3>
-    <p class="publication-authors">Weihang Li*, Hongli Xu*, <strong>Junwen Huang*†</strong>, Hyunjun Jung*, Peter KT Yu, Nassir Navab, Benjamin Busam</p>
-    <p class="publication-note">* Joint first authors; † Corresponding author</p>
-    <p class="publication-meta"><span class="publication-venue">CVPR 2025</span></p>
-  </div>
-</article>
-
-<article class="publication-item" id="pub-matchu">
-  <a class="publication-teaser" href="https://arxiv.org/abs/2403.01517" target="_blank" rel="noopener noreferrer"
-     aria-label="View MatchU: Matching Unseen Objects for 6D Pose Estimation from RGB-D Images">
-    <img src="web_pic/matchu.png" alt="MatchU teaser"
-         width="1608" height="1280"
-         class="publication-image" loading="lazy" decoding="async">
-  </a>
-  <div class="publication-info">
-    <h3 class="publication-title"><a href="https://arxiv.org/abs/2403.01517" target="_blank" rel="noopener noreferrer">MatchU: Matching Unseen Objects for 6D Pose Estimation from RGB-D Images</a></h3>
-    <p class="publication-authors"><strong>Junwen Huang</strong>, Hao Yu, Kuan-Ting Yu, Nassir Navab, Slobodan Ilic, Benjamin Busam</p>
-    <p class="publication-meta"><span class="publication-venue">CVPR 2024</span></p>
-  </div>
-</article>
-
-<article class="publication-item" id="pub-ttapose">
-  <a class="publication-teaser" href="https://ieeexplore.ieee.org/document/10976352" target="_blank" rel="noopener noreferrer"
-     aria-label="View TTAPose: Test-Time Adaptation for Unseen Object Pose Estimation">
-    <img src="web_pic/ttapose_teaser.png" alt="ttapose teaser"
-         width="3364" height="1936"
-         class="publication-image" loading="lazy" decoding="async">
-  </a>
-  <div class="publication-info">
-    <h3 class="publication-title"><a href="https://ieeexplore.ieee.org/document/10976352" target="_blank" rel="noopener noreferrer">TTAPose: Test-Time Adaptation for Unseen Object Pose Estimation</a></h3>
-    <p class="publication-authors"><strong>Junwen Huang</strong>, Peter KT Yu, Nassir Navab, Benjamin Busam</p>
-    <p class="publication-meta"><span class="publication-venue">IEEE RA-L 2025</span></p>
-  </div>
-</article>
-
-<article class="publication-item" id="pub-ssr-2d">
-  <a class="publication-teaser" href="https://arxiv.org/abs/2302.03640" target="_blank" rel="noopener noreferrer"
-     aria-label="View SSR-2D: Semantic 3D Scene Reconstruction from 2D Images">
-    <img src="web_pic/ssr2d.png" alt="SSR-2D teaser"
-         width="1029" height="1574"
-         class="publication-image" loading="lazy" decoding="async">
-  </a>
-  <div class="publication-info">
-    <h3 class="publication-title"><a href="https://arxiv.org/abs/2302.03640" target="_blank" rel="noopener noreferrer">SSR-2D: Semantic 3D Scene Reconstruction from 2D Images</a></h3>
-    <p class="publication-authors"><strong>Junwen Huang</strong>, Alexey Artemov, Yujin Chen, Shuaifeng Zhi, Kai Xu, Matthias Nießner</p>
-    <p class="publication-meta"><span class="publication-venue">IEEE TPAMI 2024</span></p>
-  </div>
-</article>
-
-<article class="publication-item" id="pub-alignist">
-  <a class="publication-teaser" href="https://arxiv.org/abs/2409.06683" target="_blank" rel="noopener noreferrer"
-     aria-label="View Alignist: CAD-Informed Orientation Distribution Estimation by Fusing Shape and Correspondences">
-    <img src="web_pic/alignist.png" alt="Alignist teaser"
-         width="1202" height="1554"
-         class="publication-image" loading="lazy" decoding="async">
-  </a>
-  <div class="publication-info">
-    <h3 class="publication-title"><a href="https://arxiv.org/abs/2409.06683" target="_blank" rel="noopener noreferrer">Alignist: CAD-Informed Orientation Distribution Estimation by Fusing Shape and Correspondences</a></h3>
-    <p class="publication-authors">Shishir Reddy Vutukur, Rasmus Laurvig Haugaard, <strong>Junwen Huang</strong>, Benjamin Busam, Tolga Birdal</p>
-    <p class="publication-meta"><span class="publication-venue">ECCV 2024</span></p>
-  </div>
-</article>
-
-<article class="publication-item" id="pub-stablepose">
-  <a class="publication-teaser" href="https://arxiv.org/abs/2102.09334" target="_blank" rel="noopener noreferrer"
-     aria-label="View StablePose: Learning 6D Object Poses from Geometrically Stable Patches">
-    <img src="web_pic/stablepose.png" alt="StablePose teaser"
-         width="875" height="750"
-         class="publication-image" loading="lazy" decoding="async">
-  </a>
-  <div class="publication-info">
-    <h3 class="publication-title"><a href="https://arxiv.org/abs/2102.09334" target="_blank" rel="noopener noreferrer">StablePose: Learning 6D Object Poses from Geometrically Stable Patches</a></h3>
-    <p class="publication-authors">Yifei Shi*, <strong>Junwen Huang*</strong>, Xin Xu, Yifan Zhang, Kai Xu</p>
-    <p class="publication-note">* Joint first authors</p>
-    <p class="publication-meta"><span class="publication-venue">CVPR 2021</span></p>
-  </div>
-</article>
-
-<article class="publication-item" id="pub-symmetrynet">
-  <a class="publication-teaser" href="https://arxiv.org/abs/2008.00485" target="_blank" rel="noopener noreferrer"
-     aria-label="View SymmetryNet: Learning to Predict Reflectional and Rotational Symmetries of 3D Shapes from Single-View RGB-D Images">
-    <img src="web_pic/symmetrynet.png" alt="SymmetryNet teaser"
-         width="1018" height="772"
-         class="publication-image" loading="lazy" decoding="async">
-  </a>
-  <div class="publication-info">
-    <h3 class="publication-title"><a href="https://arxiv.org/abs/2008.00485" target="_blank" rel="noopener noreferrer">SymmetryNet: Learning to Predict Reflectional and Rotational Symmetries of 3D Shapes from Single-View RGB-D Images</a></h3>
-    <p class="publication-authors">Yifei Shi, <strong>Junwen Huang</strong>, Hongjia Zhang, Xin Xu, Szymon Rusinkiewicz, Kai Xu</p>
-    <p class="publication-meta"><span class="publication-venue">ACM TOG 2020</span></p>
-  </div>
-</article>
-            </section>
-
-            <section class="section" id="projects" aria-labelledby="projects-heading">
-                <h2 id="projects-heading">Supervised Student Projects</h2>
-                <ul>
-                    <li>Hongli Xu and Jiaqi Hu: Pose Anything Anywhere: Model-free Object Poses from Arbitrary References (ECCV 2026)</li>
-                    <li>Jiaqi Hu: SOS!: A Streamlined Object-Conditional Transformer for Model-free Segmentation (BMVC 2026)</li>
-                    <li>Weihang Li and Hongli Xu: GCE-Pose: Global Context Enhancement for Category-level Object Pose Estimation (CVPR 2025)</li>
-                    <li>Emrah Dogan: Joint Optimization of Segmentation and Pose Estimation</li>
-                    <li>Cuong Van Dam: Unseen Object Segmentation for Industrial Bin-picking (finished)</li>
-                    <li>Haoqing Wu: 6-DoF Pose Estimation with Diffusion Models (finished)</li>
-                </ul>
-            </section>
         </main>
     </div>
 </body>

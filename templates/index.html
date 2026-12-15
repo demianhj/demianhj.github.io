@@ -13,7 +13,7 @@
     <link rel="sitemap" type="application/xml" href="/sitemap.xml">
     <link rel="icon" type="image/jpeg" href="web_pic/horse.jpg">
     <link rel="apple-touch-icon" href="web_pic/horse.jpg">
-    <link rel="stylesheet" href="assets/css/home.css">
+    <link rel="stylesheet" href="assets/css/home.css?v=academic-20261216">
 
     <meta property="og:title" content="Junwen Huang - Homepage">
     <meta property="og:site_name" content="Junwen Huang">
@@ -65,29 +65,43 @@
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
         <div class="nav-inner">
+            <a class="site-brand" href="#about">Junwen Huang</a>
             <nav class="nav-links" aria-label="Primary">
                 <a href="#about">About</a>
-                <a href="#activities">Activities</a>
                 <a href="#publications">Publications</a>
-                <a href="#projects">Student Projects</a>
+                <a href="#activities">Service</a>
             </nav>
         </div>
     </header>
 
     <div class="container">
-        <aside class="sidebar">
+        <aside class="sidebar" aria-label="Profile and affiliations">
             <div class="profile-header">
                 <img class="profile-photo" src="web_pic/me.png" alt="Junwen Huang" width="180" height="180" fetchpriority="high">
-                <h1 class="name">Junwen Huang</h1>
-                <div class="affiliation">
-                    <p class="research-tagline">Computer Vision for AI &amp; Robotics</p>
-                    <p>PhD @ Technical University of Munich</p>
-                    <p>Visiting Researcher @ University of Cambridge</p>
+                <div class="profile-summary">
+                    <h1 class="name">Junwen Huang</h1>
+                    <p class="research-tagline">Computer Vision<br> for AI &amp; Robotics</p>
                 </div>
             </div>
+
+            <div class="affiliation" aria-label="Academic affiliations">
+                <div class="institution">
+                    <a class="institution-mark" href="https://www.tum.de/en/" aria-label="Technical University of Munich">
+                        <img class="institution-logo institution-logo--tum" src="assets/images/tum.svg" alt="Technical University of Munich" width="80" height="42">
+                    </a>
+                    <p class="institution-role">Ph.D., Technical University of Munich</p>
+                </div>
+                <div class="institution">
+                    <a class="institution-mark" href="https://www.cam.ac.uk/" aria-label="University of Cambridge">
+                        <img class="institution-logo institution-logo--cambridge" src="assets/images/cambridge.svg" alt="University of Cambridge" width="186" height="40">
+                    </a>
+                    <p class="institution-role">Visiting researcher</p>
+                </div>
+            </div>
+
             <div class="contact-section">
-                <ul class="contact-list">
-                    <li><a href="mailto:junwen.huang@tum.de">junwen.huang@tum.de</a></li>
+                <a class="email-link" href="mailto:junwen.huang@tum.de">junwen.huang@tum.de</a>
+                <ul class="contact-list" aria-label="Academic and professional profiles">
                     <li><a href="https://scholar.google.com/citations?hl=de&amp;user=EqmkdrAAAAAJ">Google Scholar</a></li>
                     <li><a href="https://www.linkedin.com/in/junwen-huang-7b8b9021a/?originalSubdomain=de">LinkedIn</a></li>
                 </ul>
@@ -126,6 +140,14 @@
                 </ul>
             </section>
 
+            <section class="section" id="publications" aria-labelledby="publications-heading">
+                <div class="section-heading">
+                    <h2 id="publications-heading">Selected Publications</h2>
+                    <a class="section-link" href="https://scholar.google.com/citations?hl=de&amp;user=EqmkdrAAAAAJ">All publications <span aria-hidden="true">↗</span></a>
+                </div>
+${publications}
+            </section>
+
             <section class="section" id="activities" aria-labelledby="activities-heading">
                 <h2 id="activities-heading">Professional Activities</h2>
                 <h3>Co-organized Workshops and Challenges</h3>
@@ -155,22 +177,7 @@
                 </ul>
             </section>
 
-            <section class="section" id="publications" aria-labelledby="publications-heading">
-                <h2 id="publications-heading">Selected Publications</h2>
-${publications}
-            </section>
 
-            <section class="section" id="projects" aria-labelledby="projects-heading">
-                <h2 id="projects-heading">Supervised Student Projects</h2>
-                <ul>
-                    <li>Hongli Xu and Jiaqi Hu: Pose Anything Anywhere: Model-free Object Poses from Arbitrary References (ECCV 2026)</li>
-                    <li>Jiaqi Hu: SOS!: A Streamlined Object-Conditional Transformer for Model-free Segmentation (BMVC 2026)</li>
-                    <li>Weihang Li and Hongli Xu: GCE-Pose: Global Context Enhancement for Category-level Object Pose Estimation (CVPR 2025)</li>
-                    <li>Emrah Dogan: Joint Optimization of Segmentation and Pose Estimation</li>
-                    <li>Cuong Van Dam: Unseen Object Segmentation for Industrial Bin-picking (finished)</li>
-                    <li>Haoqing Wu: 6-DoF Pose Estimation with Diffusion Models (finished)</li>
-                </ul>
-            </section>
         </main>
     </div>
 </body>

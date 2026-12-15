@@ -17,7 +17,7 @@
     "venue": "arXiv 2026",
     "url": "https://colin-de.github.io/Metric-VLA/",
     "image": "web_pic/metric-vla.png",
-    "image_alt": "Metric-VLA connects language goals, 3D object pose feedback, and robot actions.",
+    "image_alt": "Metric-VLA tracks the current and goal object poses during real-world robot manipulation.",
     "note": "† Corresponding author",
     "links": [
       {
@@ -33,8 +33,8 @@
         "url": "https://github.com/colin-de/Metric-VLA"
       }
     ],
-    "image_width": 1941,
-    "image_height": 879
+    "image_width": 638,
+    "image_height": 546
   },
   {
     "id": "bop-refer",

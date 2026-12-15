@@ -54,8 +54,8 @@ def render_publication(publication):
         for link in publication["links"]
     )
     resources = (
-        f'\n    <ul class="publication-links" aria-label="Resources for '
-        f'{escape(publication["title"])}">\n{links}\n    </ul>' if links else ""
+        f'\n      <ul class="publication-links" aria-label="Resources for '
+        f'{escape(publication["title"])}">\n{links}\n      </ul>' if links else ""
     )
     url = checked_url(publication["url"])
     return f'''<article class="publication-item" id="pub-{escape(publication['id'])}">
@@ -68,7 +68,9 @@ def render_publication(publication):
   <div class="publication-info">
     <h3 class="publication-title"><a href="{url}" target="_blank" rel="noopener noreferrer">{escape(publication['title'])}</a></h3>
     <p class="publication-authors">{authors}</p>{note}
-    <p class="publication-meta"><span class="publication-venue">{escape(publication['venue'])}</span></p>{resources}
+    <div class="publication-meta">
+      <span class="publication-venue">{escape(publication['venue'])}</span>{resources}
+    </div>
   </div>
 </article>'''
 

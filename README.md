@@ -8,20 +8,21 @@ or build service. Existing project pages keep their own assets and URLs.
 
 ```text
 data/publications.json   Publication titles, ordered authors, venues, links, teasers
-templates/index.html    Homepage biography, interests, activities, student projects
+templates/index.html    Homepage biography, research interests, and activities
 scripts/build.py        Generates index.html using Python's standard library
 index.html              Generated homepage committed for GitHub Pages
 assets/css/home.css     Homepage styles, including responsive layouts
 assets/css/booking.css  Booking page styles
 assets/js/booking.js    Booking language switching and Cal.com integration
 booking.html            Booking page markup
+assets/images/          Official university logos
 web_pic/                Profile photo, favicon, and publication teasers
 projects/               Standalone research project pages
 ```
 
 ## Update the homepage
 
-1. Edit `templates/index.html` for biography, activities, or student projects.
+1. Edit `templates/index.html` for biography, research interests, or activities.
 2. Edit `data/publications.json` for publications. Entries appear in file order.
    Use the full author list; append `*` or `†` to names when applicable and explain
    the markers in `note`. Junwen Huang's name is highlighted automatically.
@@ -56,9 +57,11 @@ the homepage's `lastmod` in `sitemap.xml` when changing its content.
 
 ## Image sources
 
-- Metric-VLA teaser: <https://colin-de.github.io/Metric-VLA/>.
+- Metric-VLA thumbnail: provided by Junwen Huang; stored without modification.
 - BOP-Refer benchmark logo: <https://bop.felk.cvut.cz/refer/>.
+- TUM logo: the blue TUM web logo distributed with
+  <https://colin-de.github.io/Metric-VLA/>.
+- Cambridge logo: the complete official logo from <https://www.cam.ac.uk/>.
 
-The Metric-VLA project page credits its content under
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); its teaser is used
-without modification. Other research images belong to their respective authors.
+University logos retain their original artwork and proportions. Other research
+images belong to their respective authors.
