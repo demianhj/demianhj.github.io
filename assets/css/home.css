@@ -2,8 +2,8 @@
 :root {
     color-scheme: light;
     --page-width: 1140px;
-    --sidebar-width: 238px;
-    --layout-gap: 82px;
+    --sidebar-width: 288px;
+    --layout-gap: 32px;
     --ink: #1d2834;
     --text: #39434d;
     --muted: #63707c;
@@ -64,15 +64,18 @@ li + li { margin-top: 0.45rem; }
 
 /* Profile, academic affiliations, and contact details. */
 .sidebar { position: sticky; top: 105px; }
-.profile-photo { width: 156px; height: 156px; border-radius: 5px; object-fit: cover; margin-bottom: 22px; }
-.name { color: var(--ink); font: normal 33px/1.15 var(--serif); letter-spacing: -0.8px; margin-bottom: 12px; }
-.research-tagline { color: var(--muted); font-size: 14px; line-height: 1.65; }
-.affiliation { display: grid; gap: 22px; margin-top: 26px; }
+.profile-photo { width: 156px; height: 156px; border-radius: 5px; object-fit: cover; margin-bottom: 18px; }
+.name { color: var(--ink); font: normal 26px/1.25 var(--serif); letter-spacing: -0.35px; margin-bottom: 9px; }
+.research-tagline { color: var(--muted); font-size: 13px; line-height: 1.65; }
+.affiliation { display: grid; gap: 14px; margin-top: 24px; }
+.institution-logos { display: flex; align-items: center; gap: 22px; min-height: 20px; }
 .institution-mark { display: block; width: fit-content; max-width: 100%; }
 .institution-logo { object-fit: contain; object-position: left center; }
-.institution-logo--tum { width: 50px; height: auto; }
-.institution-logo--cambridge { width: 126px; height: auto; }
-.institution-role { color: var(--muted); font-size: 12px; line-height: 1.65; margin-top: 9px; max-width: 210px; }
+.institution-logo--tum { width: 34px; height: auto; }
+.institution-logo--cambridge { width: 94px; height: auto; }
+.institution-details { display: grid; gap: 8px; }
+.institution-role { color: #586675; font-size: 13px; line-height: 1.7; }
+.institution-name { white-space: nowrap; }
 .contact-section { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--line); }
 .contact-list { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; }
 .contact-list li + li { margin: 0; }
@@ -128,7 +131,7 @@ li + li { margin-top: 0.45rem; }
     .sidebar { position: static; }
 }
 @media (max-width: 1100px) {
-    :root { --sidebar-width: 210px; --layout-gap: 48px; }
+    :root { --sidebar-width: 238px; --layout-gap: 20px; }
     .nav-inner, .container { width: calc(100% - 64px); }
     .publication-item { grid-template-columns: 140px minmax(0, 1fr); gap: 20px; }
     .publication-teaser { width: 140px; height: 120px; }
@@ -142,10 +145,7 @@ li + li { margin-top: 0.45rem; }
     .profile-photo { width: 140px; height: 140px; margin: 0; }
     .profile-summary { align-self: center; }
     .research-tagline br { display: none; }
-    .affiliation { grid-column: 1 / -1; display: flex; align-items: start; gap: 50px; margin-top: 3px; }
-    .institution { flex: 1; min-width: 0; }
-    .institution-logo--tum { width: 48px; }
-    .institution-logo--cambridge { width: 122px; }
+    .affiliation { grid-column: 1 / -1; gap: 13px; margin-top: 1px; }
     .contact-section { grid-column: 1 / -1; margin: 0; padding-top: 0; border: 0; }
 }
 @media (max-width: 540px) {
@@ -157,12 +157,9 @@ li + li { margin-top: 0.45rem; }
     body { font-size: 14px; line-height: 1.8; }
     .sidebar { grid-template-columns: 104px minmax(0, 1fr); gap: 20px; padding-bottom: 25px; margin-bottom: 30px; }
     .profile-photo { width: 104px; height: 104px; }
-    .name { font-size: 29px; letter-spacing: -0.6px; margin-bottom: 8px; }
+    .name { font-size: 24px; margin-bottom: 8px; }
     .research-tagline { font-size: 12px; }
-    .affiliation { gap: 24px; margin-top: 7px; }
-    .institution-logo--tum { width: 44px; }
-    .institution-logo--cambridge { width: 116px; max-width: 100%; }
-    .institution-role { font-size: 11px; }
+    .affiliation { margin-top: 3px; }
     .section { margin-bottom: 32px; }
     .section h2 { font-size: 23px; }
     .section-link { font-size: 10px; }
@@ -175,5 +172,6 @@ li + li { margin-top: 0.45rem; }
     #activities { font-size: 13px; }
 }
 @media (max-width: 360px) {
+    .name { font-size: 22px; }
     .section-heading { align-items: flex-start; flex-direction: column; gap: 6px; }
 }
