@@ -7,7 +7,7 @@ or build service. Existing project pages keep their own assets and URLs.
 ## Structure
 
 ```text
-data/publications.json   Publication titles, ordered authors, venues, links, teasers
+data/publications.json   Publication titles, ordered authors, venues, project URLs, teasers
 templates/index.html    Homepage biography, research interests, and activities
 scripts/build.py        Generates index.html using Python's standard library
 index.html              Generated homepage committed for GitHub Pages
@@ -26,6 +26,7 @@ projects/               Standalone research project pages
 2. Edit `data/publications.json` for publications. Entries appear in file order.
    Use the full author list; append `*` or `†` to names when applicable and explain
    the markers in `note`. Junwen Huang's name is highlighted automatically.
+   Set `url` to the project's page or paper page; each entry has one Project Link.
 3. Put teaser images in `web_pic/`, provide meaningful `image_alt` text, and set
    `image_width` / `image_height` to the image's original pixel dimensions.
 4. Generate and verify the published page with Python 3.9 or newer:
@@ -58,7 +59,7 @@ the homepage's `lastmod` in `sitemap.xml` when changing its content.
 ## Image sources
 
 - Metric-VLA thumbnail: provided by Junwen Huang; stored without modification.
-- BOP-Refer benchmark logo: <https://bop.felk.cvut.cz/refer/>.
+- BOP-Refer thumbnail: provided by Junwen Huang; stored without modification.
 - TUM logo: the blue TUM web logo distributed with
   <https://colin-de.github.io/Metric-VLA/>.
 - Cambridge logo: the complete official logo from <https://www.cam.ac.uk/>.

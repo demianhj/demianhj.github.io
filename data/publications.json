@@ -19,20 +19,6 @@
     "image": "web_pic/metric-vla-robot.png",
     "image_alt": "Metric-VLA tracks the current and goal object poses during real-world robot manipulation.",
     "note": "† Corresponding author",
-    "links": [
-      {
-        "label": "Project",
-        "url": "https://colin-de.github.io/Metric-VLA/"
-      },
-      {
-        "label": "Paper",
-        "url": "https://arxiv.org/abs/2611.37830"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/colin-de/Metric-VLA"
-      }
-    ],
     "image_width": 638,
     "image_height": 546
   },
@@ -58,24 +44,10 @@
     ],
     "venue": "arXiv 2026",
     "url": "https://bop.felk.cvut.cz/refer/",
-    "image": "web_pic/bop-refer.jpg",
-    "image_alt": "BOP-Refer benchmark for grounding objects from natural-language queries.",
-    "links": [
-      {
-        "label": "Benchmark",
-        "url": "https://bop.felk.cvut.cz/refer/"
-      },
-      {
-        "label": "Paper",
-        "url": "https://arxiv.org/abs/2611.34862"
-      },
-      {
-        "label": "Toolkit",
-        "url": "https://github.com/thodan/bop_refer_toolkit"
-      }
-    ],
-    "image_width": 244,
-    "image_height": 256
+    "image": "web_pic/bop-refer-grounding.png",
+    "image_alt": "BOP-Refer grounds the small ceramic insert nearest the flashlight in an industrial scene.",
+    "image_width": 408,
+    "image_height": 398
   },
   {
     "id": "xyz-ibd",
@@ -92,7 +64,6 @@
     "url": "https://xyz-ibd.github.io/XYZ-IBD/",
     "image": "web_pic/xyz.png",
     "image_alt": "xyz-ibd teaser",
-    "links": [],
     "image_width": 717,
     "image_height": 502
   },
@@ -113,7 +84,6 @@
     "url": "https://arxiv.org/abs/2606.23634",
     "image": "web_pic/pany.jpg",
     "image_alt": "pany teaser",
-    "links": [],
     "note": "* Joint first authors; † Corresponding author",
     "image_width": 1892,
     "image_height": 1282
@@ -133,7 +103,6 @@
     "url": "https://demianhj.github.io/projects/RayPose/",
     "image": "projects/RayPose/static/images/teaser.jpg",
     "image_alt": "raypose teaser",
-    "links": [],
     "image_width": 2068,
     "image_height": 1229
   },
@@ -153,7 +122,6 @@
     "url": "https://arxiv.org/abs/2502.04293",
     "image": "web_pic/gcepose.png",
     "image_alt": "GCE-Pose teaser",
-    "links": [],
     "note": "* Joint first authors; † Corresponding author",
     "image_width": 1317,
     "image_height": 1026
@@ -173,7 +141,6 @@
     "url": "https://arxiv.org/abs/2403.01517",
     "image": "web_pic/matchu.png",
     "image_alt": "MatchU teaser",
-    "links": [],
     "image_width": 1608,
     "image_height": 1280
   },
@@ -190,7 +157,6 @@
     "url": "https://ieeexplore.ieee.org/document/10976352",
     "image": "web_pic/ttapose_teaser.png",
     "image_alt": "ttapose teaser",
-    "links": [],
     "image_width": 3364,
     "image_height": 1936
   },
@@ -209,7 +175,6 @@
     "url": "https://arxiv.org/abs/2302.03640",
     "image": "web_pic/ssr2d.png",
     "image_alt": "SSR-2D teaser",
-    "links": [],
     "image_width": 1029,
     "image_height": 1574
   },
@@ -227,7 +192,6 @@
     "url": "https://arxiv.org/abs/2409.06683",
     "image": "web_pic/alignist.png",
     "image_alt": "Alignist teaser",
-    "links": [],
     "image_width": 1202,
     "image_height": 1554
   },
@@ -245,7 +209,6 @@
     "url": "https://arxiv.org/abs/2102.09334",
     "image": "web_pic/stablepose.png",
     "image_alt": "StablePose teaser",
-    "links": [],
     "note": "* Joint first authors",
     "image_width": 875,
     "image_height": 750
@@ -265,7 +228,6 @@
     "url": "https://arxiv.org/abs/2008.00485",
     "image": "web_pic/symmetrynet.png",
     "image_alt": "SymmetryNet teaser",
-    "links": [],
     "image_width": 1018,
     "image_height": 772
   }

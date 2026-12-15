@@ -23,9 +23,9 @@ def checked_url(value):
 
 
 def render_publication(publication):
-    required = ("id", "title", "authors", "venue", "url", "image", "image_alt", "image_width", "image_height", "links")
+    required = ("id", "title", "authors", "venue", "url", "image", "image_alt", "image_width", "image_height")
     for key in required:
-        if key not in publication or not publication[key] and key != "links":
+        if key not in publication or not publication[key]:
             raise ValueError(f"Publication is missing {key!r}: {publication.get('id')}")
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", publication["id"]):
         raise ValueError(f"Invalid publication ID: {publication['id']}")
@@ -48,28 +48,20 @@ def render_publication(publication):
         f'\n    <p class="publication-note">{escape(publication["note"])}</p>'
         if publication.get("note") else ""
     )
-    links = "\n".join(
-        f'      <li><a href="{checked_url(link["url"])}" target="_blank" '
-        f'rel="noopener noreferrer">{escape(link["label"])}</a></li>'
-        for link in publication["links"]
-    )
-    resources = (
-        f'\n      <ul class="publication-links" aria-label="Resources for '
-        f'{escape(publication["title"])}">\n{links}\n      </ul>' if links else ""
-    )
     url = checked_url(publication["url"])
     return f'''<article class="publication-item" id="pub-{escape(publication['id'])}">
-  <a class="publication-teaser" href="{url}" target="_blank" rel="noopener noreferrer"
-     aria-label="View {escape(publication['title'])}">
+  <div class="publication-teaser">
     <img src="{escape(publication['image'])}" alt="{escape(publication['image_alt'])}"
          width="{publication['image_width']}" height="{publication['image_height']}"
          class="publication-image" loading="lazy" decoding="async">
-  </a>
+  </div>
   <div class="publication-info">
-    <h3 class="publication-title"><a href="{url}" target="_blank" rel="noopener noreferrer">{escape(publication['title'])}</a></h3>
+    <h3 class="publication-title">{escape(publication['title'])}</h3>
     <p class="publication-authors">{authors}</p>{note}
     <div class="publication-meta">
-      <span class="publication-venue">{escape(publication['venue'])}</span>{resources}
+      <span class="publication-venue">{escape(publication['venue'])}</span>
+      <a class="publication-project-link" href="{url}" target="_blank" rel="noopener noreferrer"
+         aria-label="Project Link: {escape(publication['title'])}">Project Link</a>
     </div>
   </div>
 </article>'''

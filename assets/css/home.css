@@ -67,16 +67,18 @@ li + li { margin-top: 0.45rem; }
 .profile-photo { width: 156px; height: 156px; border-radius: 5px; object-fit: cover; margin-bottom: 22px; }
 .name { color: var(--ink); font: normal 33px/1.15 var(--serif); letter-spacing: -0.8px; margin-bottom: 12px; }
 .research-tagline { color: var(--muted); font-size: 14px; line-height: 1.65; }
-.affiliation { display: grid; gap: 27px; margin-top: 32px; }
+.affiliation { display: grid; gap: 22px; margin-top: 26px; }
 .institution-mark { display: block; width: fit-content; max-width: 100%; }
 .institution-logo { object-fit: contain; object-position: left center; }
-.institution-logo--tum { width: 76px; height: auto; }
-.institution-logo--cambridge { width: 186px; height: auto; }
+.institution-logo--tum { width: 50px; height: auto; }
+.institution-logo--cambridge { width: 126px; height: auto; }
 .institution-role { color: var(--muted); font-size: 12px; line-height: 1.65; margin-top: 9px; max-width: 210px; }
-.contact-section { margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13px; }
-.email-link { display: inline-block; overflow-wrap: anywhere; }
-.contact-list { display: flex; flex-wrap: wrap; gap: 6px 18px; list-style: none; padding: 0; margin-top: 7px; }
+.contact-section { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--line); }
+.contact-list { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; }
 .contact-list li + li { margin: 0; }
+.contact-link { display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 4px; }
+.contact-link:hover { background: #f1f5f7; text-decoration: none; }
+.contact-icon { display: block; width: 19px; height: 19px; }
 .main-content { min-width: 0; }
 
 /* Open sections replace cards, colored panels, and shadows. */
@@ -111,23 +113,15 @@ li + li { margin-top: 0.45rem; }
     height: 140px;
     align-items: center;
     justify-content: center;
-    overflow: hidden;
-    border: 1px solid var(--line);
-    border-radius: 3px;
-    background: #fff;
 }
 .publication-image { width: 100%; height: 100%; object-fit: contain; }
 .publication-info { min-width: 0; }
-.publication-title { font-size: 15px; font-weight: 600; line-height: 1.5; margin-bottom: 7px; }
-.publication-title a { color: var(--ink); }
-.publication-title a:hover { color: var(--accent); }
+.publication-title { color: var(--ink); font-size: 15px; font-weight: 600; line-height: 1.5; margin-bottom: 7px; }
 .publication-authors { color: #53606b; font-size: 12.5px; line-height: 1.75; }
 .publication-authors strong { color: var(--ink); font-weight: 600; }
 .publication-note { color: var(--muted); font-size: 11.5px; line-height: 1.6; margin-top: 4px; }
 .publication-meta { display: flex; align-items: baseline; flex-wrap: wrap; gap: 5px 18px; margin-top: 9px; font-size: 12px; line-height: 1.6; }
 .publication-venue { color: var(--ink); font-weight: 600; }
-.publication-links { display: flex; flex-wrap: wrap; gap: 6px 14px; list-style: none; padding: 0; }
-.publication-links li + li { margin: 0; }
 
 /* Keep short screens and narrower layouts comfortable to read. */
 @media (max-height: 760px) and (min-width: 861px) {
@@ -150,10 +144,9 @@ li + li { margin-top: 0.45rem; }
     .research-tagline br { display: none; }
     .affiliation { grid-column: 1 / -1; display: flex; align-items: start; gap: 50px; margin-top: 3px; }
     .institution { flex: 1; min-width: 0; }
-    .institution-logo--tum { width: 67px; }
-    .institution-logo--cambridge { width: 180px; }
-    .contact-section { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 5px 24px; margin: 0; padding-top: 0; border: 0; }
-    .contact-list { margin: 0; }
+    .institution-logo--tum { width: 48px; }
+    .institution-logo--cambridge { width: 122px; }
+    .contact-section { grid-column: 1 / -1; margin: 0; padding-top: 0; border: 0; }
 }
 @media (max-width: 540px) {
     .nav-inner, .container { width: calc(100% - 40px); }
@@ -167,10 +160,9 @@ li + li { margin-top: 0.45rem; }
     .name { font-size: 29px; letter-spacing: -0.6px; margin-bottom: 8px; }
     .research-tagline { font-size: 12px; }
     .affiliation { gap: 24px; margin-top: 7px; }
-    .institution-logo--tum { width: 60px; }
-    .institution-logo--cambridge { width: 165px; max-width: 100%; }
+    .institution-logo--tum { width: 44px; }
+    .institution-logo--cambridge { width: 116px; max-width: 100%; }
     .institution-role { font-size: 11px; }
-    .contact-section { font-size: 12px; gap: 5px 18px; }
     .section { margin-bottom: 32px; }
     .section h2 { font-size: 23px; }
     .section-link { font-size: 10px; }
